@@ -6,7 +6,6 @@ WebOut++ is a lightweight C++ tool that fundamentally changes how you debug and 
 
 Change your C++ code, save the file, and watch the browser update instantly—no manual recompilation required.
 
-![WebOut++ Demo](https://via.placeholder.com/800x400?text=WebOut+++Screenshot+Placeholder)
 
 ## ✨ Features
 
@@ -134,4 +133,4 @@ Pull requests are welcome!
 3.  Submit a PR.
 
 ---
-*Built with ❤️ by the WebOut++ Team*
+*Built by Daksh*
